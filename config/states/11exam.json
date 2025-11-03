@@ -1,0 +1,17 @@
+{
+  "name": "수능",
+  "description": "수능 응시 상태",
+  "from_states": ["daily_routine"],
+  "to_states": ["university_application"],
+  "narration": "수능이 끝났습니다.",
+  "context": "[게임 상태: 수능]\n- 수능이 끝났습니다.\n- '대학지원하기'를 입력하면 대학 지원 단계로 넘어갑니다.",
+  "transitions": [
+    {
+      "trigger_type": "user_input",
+      "conditions": {
+        "input_contains": "대학지원하기"
+      },
+      "next_state": "university_application"
+    }
+  ]
+}
